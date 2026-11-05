@@ -16,6 +16,12 @@ Google Scholar
 
 <ul class="publication-list">
   <li>
+    <strong>Dubins Vehicle Stabilization: Finite-Time Parking and Asymptotic “Spinaway”</strong><br>
+    Miroslav Krstić, <strong>Kwang Hak Kim</strong>, Velimir Todorovski<br>
+    <em>Accepted to Automatica</em>.
+  </li>
+
+  <li>
     <strong>Constant-Sum High-Order Barrier Functions for Safety Between Parallel Boundaries</strong><br>
     <strong>Kwang Hak Kim</strong>, Mamadou Diagne, Miroslav Krstić<br>
     <em>IEEE Control Systems Letters</em>, vol. 9, pp. 1447–1452, 2025.<br>
@@ -95,6 +101,12 @@ Google Scholar
 <ul class="publication-list">
 
   <li>
+    <strong>Global Exponential and Inverse Optimal Stabilization of a 3D Nonholonomic Vehicle in Spherical Coordinates</strong><br>
+    <strong>Kwang Hak Kim</strong>, Velimir Todorovski, Mamadou Diagne, Miroslav Krstić<br>
+    <em>Submitted to IEEE Transactions on Automatic Control</em>.
+  </li>
+
+  <li>
     <strong>Fuel-Efficient Formation Flying via Constrained Extremum Seeking</strong><br>
     <strong>Kwang Hak Kim</strong>, Luis G. Crespo, Michael J. Acheson<br>
     <em>Submitted to American Control Conference (ACC 2027)</em>.
@@ -103,6 +115,13 @@ Google Scholar
   <li>
     <strong>Inverse Optimal Feedback Stabilization of 3D Nonholonomic Vehicles in Spherical Coordinates</strong><br>
     <strong>Kwang Hak Kim</strong>, Mamadou Diagne, Miroslav Krstić<br>
+    <em>Submitted to American Control Conference (ACC 2027)</em>.<br>
+    <a href="https://arxiv.org/abs/2609.36212" target="_blank">Paper</a>
+  </li>
+
+  <li>
+    <strong>Near-Rectilinear Halo Orbit Station-Keeping as a Safety Problem Under the Ephemeris Model</strong><br>
+    Evelia Zapien Ramos, <strong>Kwang Hak Kim</strong>, Miroslav Krstić, Aaron J. Rosengren<br>
     <em>Submitted to American Control Conference (ACC 2027)</em>.
   </li>
 
@@ -119,12 +138,6 @@ Google Scholar
     Velimir Todorovski, <strong>Kwang Hak Kim</strong>, Alessandro Astolfi, Miroslav Krstić<br>
     <em>Submitted to IEEE Transactions on Automatic Control</em>.<br>
     <a href="https://arxiv.org/abs/2511.15119" target="_blank">Paper</a>
-  </li>
-
-  <li>
-    <strong>Dubins Vehicle Stabilization: Deadbeat Parking and Asymptotic “Spinaway”</strong><br>
-    Miroslav Krstić, <strong>Kwang Hak Kim</strong>, Velimir Todorovski<br>
-    <em>Submitted to Automatica</em>.
   </li>
 
 </ul>
