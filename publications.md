@@ -16,6 +16,21 @@ Google Scholar
 
 <ul class="publication-list">
   <li>
+    <strong>Nonholonomic Robot Parking by Feedback — Part II: Nonmodular, Inverse Optimal,
+    Adaptive, Prescribed/Fixed-Time, and Safe Designs</strong><br>
+    <strong>Kwang Hak Kim</strong>, Velimir Todorovski, Miroslav Krstić<br>
+    <em>Accepted to IEEE Transactions on Automatic Control</em>.<br>
+    <a href="https://arxiv.org/abs/2511.15219" target="_blank">Paper</a>
+  </li>
+
+  <li>
+    <strong>Nonholonomic Robot Parking by Feedback — Part I: Modular Strict CLF Designs</strong><br>
+    Velimir Todorovski, <strong>Kwang Hak Kim</strong>, Alessandro Astolfi, Miroslav Krstić<br>
+    <em>Accepted to IEEE Transactions on Automatic Control</em>.<br>
+    <a href="https://arxiv.org/abs/2511.15119" target="_blank">Paper</a>
+  </li>
+
+  <li>
     <strong>Dubins Vehicle Stabilization: Finite-Time Parking and Asymptotic “Spinaway”</strong><br>
     Miroslav Krstić, <strong>Kwang Hak Kim</strong>, Velimir Todorovski<br>
     <em>Accepted to Automatica</em>.
@@ -125,19 +140,5 @@ Google Scholar
     <em>Submitted to American Control Conference (ACC 2027)</em>.
   </li>
 
-  <li>
-    <strong>Nonholonomic Robot Parking by Feedback — Part II: Nonmodular, Inverse Optimal,
-    Adaptive, Prescribed/Fixed-Time, and Safe Designs</strong><br>
-    <strong>Kwang Hak Kim</strong>, Velimir Todorovski, Miroslav Krstić<br>
-    <em>Submitted to IEEE Transactions on Automatic Control</em>.<br>
-    <a href="https://arxiv.org/abs/2511.15219" target="_blank">Paper</a>
-  </li>
-
-  <li>
-    <strong>Nonholonomic Robot Parking by Feedback — Part I: Modular Strict CLF Designs</strong><br>
-    Velimir Todorovski, <strong>Kwang Hak Kim</strong>, Alessandro Astolfi, Miroslav Krstić<br>
-    <em>Submitted to IEEE Transactions on Automatic Control</em>.<br>
-    <a href="https://arxiv.org/abs/2511.15119" target="_blank">Paper</a>
-  </li>
 
 </ul>

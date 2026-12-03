@@ -15,6 +15,7 @@
 # so end the date with the 4-digit year (e.g. "Jul 2026").
 # ──────────────────────────────────────────────────────────────────────
 
+- { date: "Nov 2026", text: "Parts I and II of our Nonholonomic Robot Parking by Feedback papers were accepted to IEEE Transactions on Automatic Control." }
 - { date: "Nov 2026", text: "Our Dubins vehicle stabilization paper was accepted to Automatica." }
 - { date: "Sept 2026", text: "Completed the GNC research internship at NASA Langley Research Center and co-authored the APOGEE paper, to be submitted to ACC 2027." }
 - { date: "Jul 2026", text: "Two papers accepted to CDC 2026." }
