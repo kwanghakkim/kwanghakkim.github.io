@@ -124,7 +124,8 @@ Google Scholar
   <li>
     <strong>Fuel-Efficient Formation Flying via Constrained Extremum Seeking</strong><br>
     <strong>Kwang Hak Kim</strong>, Luis G. Crespo, Michael J. Acheson<br>
-    <em>Submitted to American Control Conference (ACC 2027)</em>.
+    <em>Submitted to American Control Conference (ACC 2027)</em>.<br>
+    <a href="https://arxiv.org/abs/2611.33305" target="_blank">Paper</a>
   </li>
 
   <li>
