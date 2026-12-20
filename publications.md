@@ -117,12 +117,6 @@ Google Scholar
 <ul class="publication-list">
 
   <li>
-    <strong>Global Exponential and Inverse Optimal Stabilization of a 3D Nonholonomic Vehicle in Spherical Coordinates</strong><br>
-    <strong>Kwang Hak Kim</strong>, Velimir Todorovski, Mamadou Diagne, Miroslav Krstić<br>
-    <em>Submitted to IEEE Transactions on Automatic Control</em>.
-  </li>
-
-  <li>
     <strong>Fuel-Efficient Formation Flying via Constrained Extremum Seeking</strong><br>
     <strong>Kwang Hak Kim</strong>, Luis G. Crespo, Michael J. Acheson<br>
     <em>Submitted to American Control Conference (ACC 2027)</em>.<br>
@@ -134,6 +128,13 @@ Google Scholar
     <strong>Kwang Hak Kim</strong>, Mamadou Diagne, Miroslav Krstić<br>
     <em>Submitted to American Control Conference (ACC 2027)</em>.<br>
     <a href="https://arxiv.org/abs/2609.36212" target="_blank">Paper</a>
+  </li>
+
+  <li>
+    <strong>Global Exponential and Inverse Optimal Stabilization of a 3D Nonholonomic Vehicle in Spherical Coordinates</strong><br>
+    <strong>Kwang Hak Kim</strong>, Velimir Todorovski, Mamadou Diagne, Miroslav Krstić<br>
+    <em>Submitted to IEEE Transactions on Automatic Control</em>.<br>
+    <a href="https://arxiv.org/abs/2609.24192" target="_blank">Paper</a>
   </li>
 
   <li>
