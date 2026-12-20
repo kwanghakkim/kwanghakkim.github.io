@@ -20,20 +20,21 @@ Google Scholar
     Adaptive, Prescribed/Fixed-Time, and Safe Designs</strong><br>
     <strong>Kwang Hak Kim</strong>, Velimir Todorovski, Miroslav Krstić<br>
     <em>Accepted to IEEE Transactions on Automatic Control</em>.<br>
-    <a href="https://arxiv.org/abs/2511.15219" target="_blank">Paper</a>
+    <a href="https://ieeexplore.ieee.org/abstract/document/11846046" target="_blank">Paper</a>
   </li>
 
   <li>
     <strong>Nonholonomic Robot Parking by Feedback — Part I: Modular Strict CLF Designs</strong><br>
     Velimir Todorovski, <strong>Kwang Hak Kim</strong>, Alessandro Astolfi, Miroslav Krstić<br>
     <em>Accepted to IEEE Transactions on Automatic Control</em>.<br>
-    <a href="https://arxiv.org/abs/2511.15119" target="_blank">Paper</a>
+    <a href="https://ieeexplore.ieee.org/abstract/document/11844244" target="_blank">Paper</a>
   </li>
 
   <li>
     <strong>Dubins Vehicle Stabilization: Finite-Time Parking and Asymptotic “Spinaway”</strong><br>
     Miroslav Krstić, <strong>Kwang Hak Kim</strong>, Velimir Todorovski<br>
-    <em>Accepted to Automatica</em>.
+    <em>Accepted to Automatica</em>.<br>
+    <a href="https://www.sciencedirect.com/science/article/abs/pii/S0005109826006011" target="_blank">Paper</a>
   </li>
 
   <li>
